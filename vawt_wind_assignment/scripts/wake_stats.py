@@ -1,6 +1,6 @@
 import json, numpy as np
 out = {}
-for U in (4, 6, 8, 10):
+for U in (3, 4, 5, 6):
     s = f'case_U{U}'
     d = np.load(s + '.npz'); i = json.load(open(s + '.json'))
     D = i['D']; X = d['xc'] / D; Y = d['yc'] / D

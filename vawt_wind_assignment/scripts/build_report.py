@@ -6,11 +6,11 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docutil import Report, set_font, fmt
 
 TITLE = '三叶片扭曲型垂直轴风力机不同风速工况下气动性能与尾流场数值模拟'
-SRC = '../doc/in.docx'
+SRC = 'template.docx'  # cover page + grading table from the course template
 OUT = sys.argv[1]
 W = '.'
 
-cases = [json.load(open(f'{W}/case_U{u}.json')) for u in (4, 6, 8, 10)]
+cases = [json.load(open(f'{W}/case_U{u}.json')) for u in (3, 4, 5, 6)]
 wake = json.load(open(f'{W}/wake_stats.json'))
 static = json.load(open(f'{W}/static.json'))
 analysis = json.load(open(f'{W}/analysis.json'))

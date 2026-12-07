@@ -29,10 +29,12 @@ class Report:
 
     def h1(self, text):
         p = self.d.add_paragraph(); fmt(p, first_indent=False, before=12, after=6)
+        p.paragraph_format.keep_with_next = True
         set_font(p.add_run(text), 15, True, east='黑体'); return p
 
     def h2(self, text):
         p = self.d.add_paragraph(); fmt(p, first_indent=False, before=6, after=3)
+        p.paragraph_format.keep_with_next = True
         set_font(p.add_run(text), 13, True, east='黑体'); return p
 
     def para(self, text, indent=True, align=WD_ALIGN_PARAGRAPH.JUSTIFY):
